@@ -1,0 +1,8 @@
+# Arquivos binários: o Git não deve converter quebras de linha neles
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.heic binary
+*.ico binary
